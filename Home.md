@@ -1,1 +1,1 @@
-Welcome to the 2020-PC.2-AutoAspiradora wiki!
+Bienvenido a la wiki del Proyecto Aspiradora (PC2)!

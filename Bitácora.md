@@ -1,4 +1,4 @@
-# Bitácora de proyecto
+## En este archivo se listan los distintos eventos y tareas realizadas durante el proyecto.
 
 ### 12/10/2020
 Se levantó un servidor con Node.js, que permite visualizar la interfaz web creada por el grupo anterior del proyecto.

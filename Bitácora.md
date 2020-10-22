@@ -10,3 +10,6 @@ Se creó un proyecto en plataforma Tinkercad de Autodesk, y se agregaron los dif
 
 ### 20/10/2020
 Se continuó con el proyecto en Thinkercad, creando un circuito simple con algunos de los componentes del robot (Sensor ultrasonico, una rueda con encoder y servomotor) modelando al mismo para simular su comportamiento.
+
+### 22/10/2020
+Se modifico la interfaz de la pagina web del control del robot. Se agrego bootstrap, se puso un d-pad, switches para automatico y aspirado, y un mapa de ejemplo.

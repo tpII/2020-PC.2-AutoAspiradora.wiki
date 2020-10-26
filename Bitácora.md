@@ -13,3 +13,6 @@ Se continuó con el proyecto en Thinkercad, creando un circuito simple con algun
 
 ### 22/10/2020
 Se modifico la interfaz de la pagina web del control del robot. Se agrego bootstrap, se puso un d-pad, switches para automatico y aspirado, y un mapa de ejemplo.
+
+### 25/10/2020
+Se realizó el informe de avance, para entregarlo el dia 26/10/2020.

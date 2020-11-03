@@ -16,3 +16,6 @@ Se modifico la interfaz de la pagina web del control del robot. Se agrego bootst
 
 ### 25/10/2020
 Se realizó el informe de avance, para entregarlo el dia 26/10/2020.
+
+### 3/11/2020
+Se comenzaron a implementar hilos con Pthread para simular los sensores.

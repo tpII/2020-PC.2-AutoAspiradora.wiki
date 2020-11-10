@@ -19,3 +19,6 @@ Se realizó el informe de avance, para entregarlo el dia 26/10/2020.
 
 ### 3/11/2020
 Se comenzaron a implementar hilos con Pthread para simular los sensores.
+
+### 10/11/2020
+Se comenzó a programar la maquina de estados que controlará el comportamiento del robot en modo automático.

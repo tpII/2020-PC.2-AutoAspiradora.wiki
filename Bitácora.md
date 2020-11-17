@@ -25,5 +25,12 @@ Se comenzó a programar la maquina de estados que controlará el comportamiento 
 
 ### CREO QUE FALTABA ALGO ACA
 
-### 17/11/2020
+### 17/11/2020 
+## Rama desarrolloMEF
 Se trabajo con la simulacion del funcionamiento del robot con los threads. Se logro llegar a algo funcional, aunque todavia falta pulir.
+
+## Rama comunicacion_simulacion_servidor
+Se creo un archivo y su correspondiente cabecera, que permiten crear una conexión, como cliente, con el servidor Node.js y enviarle los datos por HTTP. Se utilizó la librería CURL para C, para instalarla en Ubuntu se utilizó el siguiente comando:
+```console
+$ sudo apt install libcurl4-openssl-dev
+```

@@ -22,3 +22,8 @@ Se comenzaron a implementar hilos con Pthread para simular los sensores.
 
 ### 10/11/2020
 Se comenzó a programar la maquina de estados que controlará el comportamiento del robot en modo automático.
+
+### CREO QUE FALTABA ALGO ACA
+
+### 17/11/2020
+Se trabajo con la simulacion del funcionamiento del robot con los threads. Se logro llegar a algo funcional, aunque todavia falta pulir.

@@ -34,5 +34,5 @@ $ sudo apt install libcurl4-openssl-dev
 ```
 
 ### 23/11/2020
-Se mergaron las ramas comunicacion_simulacion_servidor y desarrolloMef con en la rama entrega_2.   
+Se mergaron las ramas _comunicacion_simulacion_servidor_ y _desarrolloMef_ con en la _rama entrega_2_.   
 Se continuó desarrrollando la estructura de Grafo que utilzará hacer el mapa de la habitación en la que se mueva el robot.

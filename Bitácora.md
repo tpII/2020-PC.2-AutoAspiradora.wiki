@@ -34,3 +34,7 @@ Se creo un archivo y su correspondiente cabecera, que permiten crear una conexi�
 ```console
 $ sudo apt install libcurl4-openssl-dev
 ```
+
+### 23/11/2020
+Se mergaron las ramas comunicacion_simulacion_servidor y desarrolloMef con en la rama entrega_2.   
+Se continuó desarrrollando la estructura de Grafo que utilzará hacer el mapa de la habitación en la que se mueva el robot.

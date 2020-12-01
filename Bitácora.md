@@ -36,3 +36,6 @@ $ sudo apt install libcurl4-openssl-dev
 ### 23/11/2020
 Se mergaron las ramas _comunicacion_simulacion_servidor_ y _desarrolloMef_ con en la _rama entrega_2_.   
 Se continuó desarrrollando la estructura de Grafo que utilzará hacer el mapa de la habitación en la que se mueva el robot.
+
+### 27/11/2020 - 1/12/2020
+Se continua trabajando en el mapeo de la habitacion utilizando un algoritmo recursivo para crear el grafo.

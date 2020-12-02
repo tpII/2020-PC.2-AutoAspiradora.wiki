@@ -39,3 +39,6 @@ Se continuó desarrrollando la estructura de Grafo que utilzará hacer el mapa d
 
 ### 27/11/2020 - 1/12/2020
 Se continua trabajando en el mapeo de la habitacion utilizando un algoritmo recursivo para crear el grafo.
+
+### 2/12/2020
+Se continuó con el mapeo de la habitación. Se llegó a un algoritmo funcional.
